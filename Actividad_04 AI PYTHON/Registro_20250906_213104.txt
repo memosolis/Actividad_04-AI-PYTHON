@@ -1,0 +1,7 @@
+Nombres: Guillermo Solis
+Apellidos: Solis
+Edad: 20 anios
+Estatura: 177
+Telefono: 961273628
+Genero: Hombre
+
